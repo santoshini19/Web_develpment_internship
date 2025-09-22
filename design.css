@@ -1,0 +1,148 @@
+body{
+    font-family: Arial, sans-serif;
+     margin: 0;
+     padding: 0;
+     line-height: 1.6;
+     background-color: #f4f4f4;
+     color: #333;
+    
+}
+
+*{
+    box-sizing: border-box;
+}
+
+main-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(105, 44, 44, 0.1);
+
+}
+
+.main-header .logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.main-nav ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+.main-nav li{
+    margin-left: 1.5rem;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease;
+
+}
+
+.main-nav a:hover{
+    color: #2d4055;
+}
+
+.hero-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 80vh;
+    background: #3b628b;
+    color: #dbb6b6;
+    padding: 2rem;
+
+}
+
+.hero-section h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-section p{
+    font-size: 1.2rem;
+    max-width: 600px;
+}
+
+.cta-button{
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    margin-top: 1rem;
+    background: #ce8484;
+    color: #007BFF;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+
+
+}
+
+.cta-button:hover{
+    background: #b1a9a9;
+}
+
+.main-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2rem;
+    background: #333;
+    color: #fff;
+    text-align: center;
+}
+
+.main-footer .social-links a{
+    color: #fff;
+    margin-left: 1rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.main-footer .social-links a:hover{
+    color: #007BFF;
+}
+
+@media (max-width: 768px){
+    .main-header{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .main-nav ul{
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        margin-top: 1rem;
+    }
+
+    .main-nav li{
+        margin: 0.5rem 0;
+    }
+
+    .hero-section h1{
+        font-size: 2rem;
+    }
+
+    .hero-section p{
+        font-size: 1rem;
+    }
+
+    .main-footer{
+        flex-direction: column;
+    }
+
+    .main-footer .social-links{
+        margin-top: 1rem;
+    }
+}
